@@ -2,7 +2,7 @@
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
         "namespace": "android_app",
-        "package_name": "app.netlify.spordefteri.twa",
-        "sha256_cert_fingerprints": ["4A:FA:BA:56:2A:3E:C0:B9:A4:55:C8:05:29:0A:EE:4E:71:4F:AA:56:6D:CB:B4:89:E6:2C:85:C2:09:E9:E1:FD"]
+        "package_name": "io.github.spordestek.twa",
+        "sha256_cert_fingerprints": ["94:7E:15:C9:19:99:47:2F:B1:22:E2:F6:52:66:FB:F4:B6:B1:02:0C:D1:E4:A4:92:C4:7F:4E:B7:13:81:0D:CC"]
       }
     }]
