@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.netlify.spordefteri.twa",
+        "sha256_cert_fingerprints": ["4A:FA:BA:56:2A:3E:C0:B9:A4:55:C8:05:29:0A:EE:4E:71:4F:AA:56:6D:CB:B4:89:E6:2C:85:C2:09:E9:E1:FD"]
+      }
+    }]
